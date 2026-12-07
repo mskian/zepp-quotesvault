@@ -1,0 +1,31 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@zeppos/zml':
+        specifier: ^0.0.43
+        version: 0.0.43
+    devDependencies:
+      '@zeppos/device-types':
+        specifier: 4.0.0
+        version: 4.0.0
+
+packages:
+
+  '@zeppos/device-types@4.0.0':
+    resolution: {integrity: sha512-As1r/7/+ucMbem6lqWIgzMqKw/vhzLNIz4muHF/LssL/5RZD5dfMR/pkaIb8YSrEnpGxRGFZffecPPMjsZO4Ag==}
+
+  '@zeppos/zml@0.0.43':
+    resolution: {integrity: sha512-3pmyT9qbNwcEh6Vu2khH+1OEeYInYm6zZWVQsp2Jz+UrvGo/xxp9cbqjfXiOh4LvM0b3p560tBWFtlROwKbL0w==}
+
+snapshots:
+
+  '@zeppos/device-types@4.0.0': {}
+
+  '@zeppos/zml@0.0.43': {}

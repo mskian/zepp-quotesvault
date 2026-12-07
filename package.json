@@ -1,0 +1,17 @@
+{
+  "name": "QuotesVault",
+  "version": "1.0.0",
+  "description": "Get Random Quotes on your Active 2.",
+  "main": "app.js",
+  "scripts": {
+    "test": "zeus preview"
+  },
+  "author": "Santhosh Veer",
+  "license": "MIT",
+  "devDependencies": {
+    "@zeppos/device-types": "4.0.0"
+  },
+  "dependencies": {
+    "@zeppos/zml": "^0.0.43"
+  }
+}
